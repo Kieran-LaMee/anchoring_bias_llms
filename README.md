@@ -2,9 +2,11 @@
 
 Code and raw data behind the article **"Frontier AI Inherited a Human Bias, and the Habit of Denying It"** (Kieran LaMee, *Stern Tech Stack*).
 
+A note on AI usage - while the idea behind the work, the article itself, and the experimental design were created by me (Kieran), this code was largely created by AI.
+
 ## The question
 
-A guest speaker once mentioned in passing that AI agents don't have anchoring bias. This repo tests that. Drawing on Kahneman & Tversky's classic anchoring experiments (the rigged wheel-of-fortune, and the German trial judges with the dice), it asks a practical question: **when a model says it has ignored a number, can you trust it?** Mostly, it turns out, you can't — several frontier models state they're setting a random anchor aside, then anchor to it anyway.
+**When a model says it has ignored a number, can you trust it?** Mostly, it turns out, you can't — several frontier models state they're setting a random anchor aside, then anchor to it anyway.
 
 ## The experiment
 
