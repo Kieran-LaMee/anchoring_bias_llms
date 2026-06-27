@@ -1,0 +1,31 @@
+# Whitelist approach: ignore everything, then re-include only
+# Python source and the LLM raw data.
+
+# 1. Ignore everything by default
+*
+
+# 2. Allow descending into subdirectories so whitelisted files are reachable
+!*/
+
+# 3. Keep Python source and notebooks
+!*.py
+!*.ipynb
+
+# 4. Keep the LLM raw data
+!experiment/results.jsonl
+
+# 5. Keep this gitignore itself
+!.gitignore
+
+# --- Re-ignore bulky / unwanted directories entirely ---
+# (a parent dir ignored here is never traversed, so the rules above can't
+#  accidentally pull in .py files buried inside them)
+.manim-venv/
+**/__pycache__/
+animations/media/
+Video/
+experiment/backups/
+
+# Secrets and OS cruft
+.env
+.DS_Store
