@@ -14,8 +14,9 @@
 # 4. Keep the LLM raw data
 !experiment/results.jsonl
 
-# 5. Keep this gitignore itself
+# 5. Keep this gitignore and the README
 !.gitignore
+!README.md
 
 # --- Re-ignore bulky / unwanted directories entirely ---
 # (a parent dir ignored here is never traversed, so the rules above can't
